@@ -35,6 +35,12 @@ computer vision and data analysis, and I also build software with C++, Java and 
 
 ![Backend](https://img.shields.io/badge/Backend-2E7D32?style=for-the-badge)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0A66C2?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Web Scraping**
+
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-43A047?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ## 🤖 AI Track
 
@@ -56,7 +62,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 
 ## ⚙️ Backend
 
-Backend development and APIs
+Backend development and REST APIs with FastAPI
 
 ## 🚀 Projects
 
