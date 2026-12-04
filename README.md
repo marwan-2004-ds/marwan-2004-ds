@@ -22,6 +22,20 @@ computer vision and data analysis, and I also build software with C++, Java and 
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 
+**Machine Learning & Deep Learning**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Backend & APIs**
+
+![Backend](https://img.shields.io/badge/Backend-2E7D32?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0A66C2?style=for-the-badge)
+
 ## 🤖 AI Track
 
 | Area | Skills |
@@ -42,7 +56,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 
 ## ⚙️ Backend
 
-Backend development
+Backend development and APIs
 
 ## 🚀 Projects
 
