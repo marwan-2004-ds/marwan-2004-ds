@@ -1,6 +1,6 @@
 # Hi, I'm Marwan 👋
 
-AI & Data enthusiast with a full AI diploma. I work on machine learning, deep learning,
+AI & Data enthusiast with a full AI diploma. I work on machine learning, deep learning, reinforcement learning,
 computer vision and data analysis, and I also build software with C++, Java and the web.
 
 ## 🛠️ Skills
@@ -65,6 +65,10 @@ computer vision and data analysis, and I also build software with C++, Java and 
 | **Deep Learning** | Neural networks, activation and loss functions, backpropagation, optimizers, regularization, dropout, batch normalization |
 | **Computer Vision** | OpenCV, CNNs, transfer learning, image classification, object detection (YOLO), face classification |
 | **Sequence & NLP** | Text preprocessing, word embeddings, RNN, LSTM, GRU, attention, Transformers |
+| **Reinforcement Learning: Dynamic Programming** | Policy iteration, value iteration |
+| **Reinforcement Learning: Monte Carlo** | First-visit and every-visit Monte Carlo, incremental mean |
+| **Reinforcement Learning: Temporal Difference** | TD prediction and TD control, SARSA |
+| **Deep Reinforcement Learning** | Deep Q-Network (DQN): vanilla DQN and convolutional DQN |
 | **Libraries** | Scikit-learn, TensorFlow, Keras, Streamlit, Jupyter |
 
 ## ⚙️ Backend
