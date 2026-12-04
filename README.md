@@ -42,6 +42,13 @@ computer vision and data analysis, and I also build software with C++, Java and 
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-43A047?style=for-the-badge)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
+**Algorithms & Data Structures (C++ & Python)**
+
+![Algorithms](https://img.shields.io/badge/Algorithms-6A1B9A?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data_Structures-AD1457?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ## 🤖 AI Track
 
 | Area | Skills |
@@ -75,6 +82,6 @@ Backend development and REST APIs with FastAPI
 | [KenKen Solver](https://github.com/marwan-2004-ds/kenken-solver) | AI search and genetic algorithm |
 | [Quran Web App](https://github.com/marwan-2004-ds/quran) | Installable web app with recitations |
 | [Movie Portal](https://github.com/marwan-2004-ds/movie-portal-website) | HTML, CSS, JavaScript and TMDB API |
-| [C++ Projects](https://github.com/marwan-2004-ds/cpp-projects) | Library, restaurant and ticket systems |
+| [C++ Projects](https://github.com/marwan-2004-ds/cpp-projects) | Library, restaurant, ticket systems and algorithms |
 | [Hotel Management](https://github.com/marwan-2004-ds/hotel-management-java) | Java Swing (work in progress) |
 | [SQL & KPI Reference](https://github.com/marwan-2004-ds/sql-and-kpi-reference) | 200 SQL answers and a KPI guide |
