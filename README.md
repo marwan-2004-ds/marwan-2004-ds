@@ -20,6 +20,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 
 **AI**
 
@@ -32,6 +33,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 
 | Project | About |
 |---|---|
+| [Apple Power BI Dashboard](https://github.com/marwan-2004-ds/apple-powerbi-dashboard) | Sales, stores, employees and sentiment |
 | [Art Work Classification](https://github.com/marwan-2004-ds/art-work-classification) | CNN and transfer learning |
 | [Data Analysis Projects](https://github.com/marwan-2004-ds/data-analysis-projects) | Netflix, Titanic, IMDb, Telco churn and more |
 | [28 Pandas Projects](https://github.com/marwan-2004-ds/pandas-28-projects) | Solved and executed notebooks |
