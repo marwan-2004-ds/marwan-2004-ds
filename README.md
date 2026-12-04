@@ -22,12 +22,27 @@ computer vision and data analysis, and I also build software with C++, Java and 
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 
-**AI**
+## 🤖 AI Track
 
-- Machine Learning and Deep Learning
-- Computer Vision: object detection, face classification, image classification
+| Area | Skills |
+|---|---|
+| **Python** | Introduction to Python, data types, control flow, functions, data structures, OOP, file handling, exceptions, modules |
+| **Math for AI** | Linear algebra, calculus, probability, statistics |
+| **Data Analysis** | NumPy, Pandas, data cleaning, preprocessing, EDA, feature engineering |
+| **Visualization** | Matplotlib, Seaborn, Plotly, Power BI |
+| **Data Collection** | SQL, web scraping (BeautifulSoup, Selenium) |
+| **Supervised Learning** | Linear, polynomial and logistic regression, Ridge, Lasso, KNN, Naive Bayes, SVM, decision trees |
+| **Ensemble Methods** | Random forest, bagging, boosting, AdaBoost, gradient boosting, XGBoost |
+| **Unsupervised Learning** | K-Means, hierarchical clustering, DBSCAN, PCA |
+| **Model Evaluation** | Train/test split, cross-validation, hyperparameter tuning, confusion matrix, precision, recall, F1, ROC-AUC |
+| **Deep Learning** | Neural networks, activation and loss functions, backpropagation, optimizers, regularization, dropout, batch normalization |
+| **Computer Vision** | OpenCV, CNNs, transfer learning, image classification, object detection (YOLO), face classification |
+| **Sequence & NLP** | Text preprocessing, word embeddings, RNN, LSTM, GRU, attention, Transformers |
+| **Libraries** | Scikit-learn, TensorFlow, Keras, Streamlit, Jupyter |
 
-**Backend development**
+## ⚙️ Backend
+
+Backend development
 
 ## 🚀 Projects
 
