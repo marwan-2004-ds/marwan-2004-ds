@@ -27,6 +27,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -69,7 +70,7 @@ computer vision and data analysis, and I also build software with C++, Java and 
 | **Reinforcement Learning: Monte Carlo** | First-visit and every-visit Monte Carlo, incremental mean |
 | **Reinforcement Learning: Temporal Difference** | TD prediction and TD control, SARSA |
 | **Deep Reinforcement Learning** | Deep Q-Network (DQN): vanilla DQN and convolutional DQN |
-| **Libraries** | Scikit-learn, TensorFlow, Keras, Streamlit, Jupyter |
+| **Libraries** | Scikit-learn, TensorFlow, Keras, PyTorch, Streamlit, Jupyter |
 
 ## ⚙️ Backend
 
@@ -80,6 +81,7 @@ Backend development and REST APIs with FastAPI
 | Project | About |
 |---|---|
 | [Apple Power BI Dashboard](https://github.com/marwan-2004-ds/apple-powerbi-dashboard) | Sales, stores, employees and sentiment |
+| [Reinforcement Learning Projects](https://github.com/marwan-2004-ds/reinforcement-learning-projects) | Monte Carlo control and Deep Q-Networks |
 | [Art Work Classification](https://github.com/marwan-2004-ds/art-work-classification) | CNN and transfer learning |
 | [Data Analysis Projects](https://github.com/marwan-2004-ds/data-analysis-projects) | Netflix, Titanic, IMDb, Telco churn and more |
 | [28 Pandas Projects](https://github.com/marwan-2004-ds/pandas-28-projects) | Solved and executed notebooks |
