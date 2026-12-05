@@ -1,4 +1,4 @@
-# Hi, I'm Marwan 👋
+# Hi, I'm Marwan Ashraf 👋
 
 AI & Data enthusiast with a full AI diploma. I work on machine learning, deep learning, reinforcement learning,
 computer vision and data analysis, and I also build software with C++, Java and the web.
