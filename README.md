@@ -3,6 +3,8 @@
 AI & Data enthusiast with a full AI diploma. I work on machine learning, deep learning, reinforcement learning,
 computer vision and data analysis, and I also build software with C++, Java and the web.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marwan-ashref-684b302b9/)
+
 ## 🛠️ Skills
 
 **Languages**
@@ -89,5 +91,5 @@ Backend development and REST APIs with FastAPI
 | [Quran Web App](https://github.com/marwan-2004-ds/quran) | Installable web app with recitations |
 | [Movie Portal](https://github.com/marwan-2004-ds/movie-portal-website) | HTML, CSS, JavaScript and TMDB API |
 | [C++ Projects](https://github.com/marwan-2004-ds/cpp-projects) | Library, restaurant, ticket systems and algorithms |
-| [Hotel Management](https://github.com/marwan-2004-ds/hotel-management-java) | Java Swing (work in progress) |
+| [Hotel Management](https://github.com/marwan-2004-ds/hotel-management-java) | Java Swing desktop application |
 | [SQL & KPI Reference](https://github.com/marwan-2004-ds/sql-and-kpi-reference) | 200 SQL answers and a KPI guide |
