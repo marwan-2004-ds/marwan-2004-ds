@@ -3,6 +3,7 @@
 AI & Data enthusiast with a full AI diploma. I work on machine learning, deep learning, reinforcement learning,
 computer vision and data analysis, and I also build software with C++, Java and the web.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6D8CFF?style=for-the-badge)](https://marwan-2004-ds.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marwan-ashref-684b302b9/)
 
 ## 🛠️ Skills
