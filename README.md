@@ -83,7 +83,7 @@ Backend development and REST APIs with FastAPI
 
 | Project | About |
 |---|---|
-| [DataPilot AI](https://github.com/marwan-2004-ds/datapilot-ai) | Automated data analysis, machine learning, Excel and Power BI files |
+| [DataPilot AI](https://github.com/marwan-2004-ds/datapilot-ai) | Automated data analysis, machine learning, Excel and Power BI files · [Live demo](https://datapilot-marwan.streamlit.app) |
 | [Apple Power BI Dashboard](https://github.com/marwan-2004-ds/apple-powerbi-dashboard) | Sales, stores, employees and sentiment |
 | [Reinforcement Learning Projects](https://github.com/marwan-2004-ds/reinforcement-learning-projects) | Monte Carlo control and Deep Q-Networks |
 | [Art Work Classification](https://github.com/marwan-2004-ds/art-work-classification) | CNN and transfer learning |
